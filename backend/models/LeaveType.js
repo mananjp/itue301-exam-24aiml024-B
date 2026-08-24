@@ -5,6 +5,7 @@ const leaveTypeSchema = new mongoose.Schema(
     name: {
       type: String,
       required: [true, 'Leave type name is required'],
+      enum: ['Casual', 'Sick', 'Earned', 'CompOff'],
       trim: true,
       unique: true,
     },
